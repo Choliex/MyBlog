@@ -1,0 +1,53 @@
+body{
+    padding-top: 70px;
+}
+#out{
+    background-color: #e1e1e1;
+    padding-bottom: 10px;
+    padding-left: 8%;
+    padding-top: 20px;
+}
+#out>img{
+   border-radius: 30px;height: 30px;background-color: #e7e7e7; margin-left: 20px
+}
+#nickname_span{
+    margin-left: 5px;line-height: 50px
+}
+#blog_content{
+    margin-left: 55px;padding-bottom: 10px
+}
+#img_div{
+    margin-left: 55px;
+}
+#time_span{
+    margin-left: 20px;
+    display: inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+hr{
+    background-color: rgba(239,242,244,0.77);
+    display: block;
+    margin: 0;
+}
+#comment_div{
+    position: relative;
+    margin-top: 5px;
+}
+#comment_contain{
+    margin-top: 15px;
+}
+.comments_div{
+    padding-left: 20px;
+    margin-top: 10px;
+    width: 80%;
+}
+#com{
+    color: white; display: inline-block;border: 0px;background-color: #4ea4e1;border-radius: 2px;width: 60px;
+}
+#com:hover{
+    background-color: #99d2e1;
+}
+#comment_div span{
+    cursor: pointer;
+}
